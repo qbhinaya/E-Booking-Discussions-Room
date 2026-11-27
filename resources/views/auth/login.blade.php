@@ -50,13 +50,6 @@
                 <p>Masuk dengan akun yang sudah terdaftar</p>
             </div>
 
-            <span class="demo-label">Pilih Akun Demo</span>
-            <div class="demo-accounts">
-                <button type="button" class="demo-account-btn active" data-email="faisa@student.telkomuniversity.ac.id" onclick="fillDemoAccount(this)">Mahasiswa</button>
-                <button type="button" class="demo-account-btn" data-email="pengelola@telkomuniversity.ac.id" onclick="fillDemoAccount(this)">Pengelola</button>
-                <button type="button" class="demo-account-btn" data-email="admin@telkomuniversity.ac.id" onclick="fillDemoAccount(this)">Admin</button>
-            </div>
-
             <form method="POST" action="{{ route('login') }}">
                 @csrf
 
@@ -67,7 +60,7 @@
                         class="form-control"
                         id="email"
                         name="email"
-                        value="{{ old('email', 'faisa@student.telkomuniversity.ac.id') }}"
+                        value="{{ old('email') }}"
                         placeholder="nama@student.telkomuniversity.ac.id"
                         required
                         autofocus
